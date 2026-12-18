@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f0">
+  <meta name="description" content="Visit MVUA Spa in Nakuru at Shopper's Paradise, or book MVUA On The Move for a mobile treatment at your home, hotel or office.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MVUA Spa in Nakuru | Luxury Spa, Your Way">
+  <meta property="og:description" content="Book an in-spa visit at Shopper's Paradise or a mobile spa treatment at your place in Nakuru.">
+  <meta property="og:url" content="https://mvua.co.ke">
+  <meta property="og:image" content="https://mvua.co.ke/assets/social-sharing.svg">
+  <meta property="og:image:type" content="image/svg+xml">
+  <meta property="og:image:alt" content="MVUA Spa in Nakuru: luxury spa visits and mobile spa treatments.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>MVUA Spa in Nakuru | Luxury Spa, Your Way</title>
+  <link rel="canonical" href="https://mvua.co.ke">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="MVUA Spa home">
+        <span class="brand-logo"><img src="./assets/logo.jpeg" width="48" height="48" alt="MVUA Spa logo"></span>
+        <span class="brand-copy"><strong>MVUA Spa</strong><small>Nakuru · Kenya</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <a href="#experiences">Experiences</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#book">Book</a>
+        <a href="#contact">Contact</a>
+        <a class="button button-small button-spa nav-book" href="#book" data-book="spa">Book a visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <img class="hero-poster" src="./assets/hero-poster.svg" width="1600" height="1000" alt="" fetchpriority="high">
+        <video class="hero-video" id="ambient-video" autoplay muted loop playsinline preload="none" poster="./assets/hero-poster.svg">
+          <source data-src="./assets/ambient-rain.mp4" type="video/mp4">
+        </video>
+        <div class="hero-shade"></div>
+        <div class="rain-field" id="rain-field"></div>
+      </div>
+      <div class="shell hero-content">
+        <p class="eyebrow"><span aria-hidden="true"></span> Two ways to feel cared for</p>
+        <h1 id="hero-title">Luxury Spa,<br><em>Your Way.</em></h1>
+        <p class="hero-intro">Visit our Nakuru spa, or let our mobile team bring the spa experience to you.</p>
+        <div class="hero-actions">
+          <a class="button button-spa hero-button" href="#book" data-book="spa">Visit Our Spa at Shopper's Paradise</a>
+          <a class="button button-mobile hero-button" href="#book" data-book="mobile">Book MVUA On The Move</a>
+        </div>
+        <p class="hero-note">In-spa care or mobile care. Choose what works for you.</p>
+      </div>
+      <a class="hero-scroll" href="#experiences">Explore both experiences <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="experiences section-pad" id="experiences" aria-labelledby="experiences-title">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-dark">Two separate experiences</p>
+          <h2 id="experiences-title">Choose where you want <em>to unwind.</em></h2>
+          <p>One care experience at our spa. A separate service that comes to your place.</p>
+        </div>
+        <div class="experience-grid" id="experience-cards"></div>
+      </div>
+    </section>
+
+    <section class="services section-pad" id="services" aria-labelledby="services-title">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-dark">The treatment menu</p>
+          <h2 id="services-title">Care for your <em>moment.</em></h2>
+          <p>Pricing is available on request. Steam is an in-spa service only, to be confirmed.</p>
+        </div>
+        <div class="service-list" id="service-list"></div>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <div class="about-title">
+          <p class="eyebrow">Our name, our feeling</p>
+          <h2 id="about-title">A little rain.<br><em>A lot of renewal.</em></h2>
+          <p class="about-motto" id="about-motto"></p>
+        </div>
+        <div class="about-copy">
+          <p class="about-intro">“Mvua” means rain in Swahili. Rain brings calm, renewal and the conditions for life to flourish. We created MVUA as a warm place to pause and care for yourself.</p>
+          <p>Open since <span id="open-since"></span>, our spa has welcomed guests into a more personal kind of escape, with private treatment rooms and a lounge to settle into before or after your treatment.</p>
+          <div class="about-facts" id="about-facts"></div>
+          <p class="product-note">We use products from <span id="product-list"></span>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking section-pad" id="book" aria-labelledby="booking-title">
+      <div class="shell booking-layout">
+        <div class="booking-intro">
+          <p class="eyebrow eyebrow-dark">Start with where</p>
+          <h2 id="booking-title">Make room for <em>you.</em></h2>
+          <p>Send your request to us on WhatsApp. Your booking is confirmed only when MVUA replies.</p>
+          <div class="booking-key">
+            <span class="key-spa">In-spa visit</span>
+            <span class="key-mobile">Mobile spa visit</span>
+          </div>
+        </div>
+        <form class="booking-form" id="booking-form" novalidate>
+          <fieldset class="where-fieldset" aria-describedby="where-error">
+            <legend>Where do you want your treatment?</legend>
+            <label class="choice-card choice-spa" for="where-spa">
+              <input id="where-spa" name="where" type="radio" value="spa" checked>
+              <span><strong>At MVUA Spa</strong><small id="where-spa-label"></small></span>
+            </label>
+            <label class="choice-card choice-mobile" for="where-mobile">
+              <input id="where-mobile" name="where" type="radio" value="mobile">
+              <span><strong>MVUA On The Move</strong><small>My home / hotel / office</small></span>
+            </label>
+            <span class="field-error" id="where-error" aria-live="polite"></span>
+          </fieldset>
+
+          <div class="mobile-fields" id="mobile-fields" hidden>
+            <div class="field">
+              <label for="place-type">Place type <span aria-hidden="true">*</span></label>
+              <select id="place-type" name="placeType" disabled aria-describedby="place-type-error">
+                <option value="">Choose a place</option>
+              </select>
+              <span class="field-error" id="place-type-error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="location-detail">Area and landmark <span aria-hidden="true">*</span></label>
+              <input id="location-detail" name="locationDetail" type="text" autocomplete="street-address" placeholder="e.g. Milimani, near ..." disabled aria-describedby="location-detail-error">
+              <span class="field-error" id="location-detail-error" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="service">Service <span aria-hidden="true">*</span></label>
+            <select id="service" name="service" required aria-describedby="service-error">
+              <option value="">Choose a service</option>
+            </select>
+            <span class="field-error" id="service-error" aria-live="polite"></span>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="preferred-date">Preferred date <span aria-hidden="true">*</span></label>
+              <input id="preferred-date" name="date" type="date" required aria-describedby="date-error">
+              <span class="field-error" id="date-error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="preferred-time">Preferred time <span aria-hidden="true">*</span></label>
+              <input id="preferred-time" name="time" type="time" required aria-describedby="time-error">
+              <span class="field-error" id="time-error" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="guest-name">Your name <span aria-hidden="true">*</span></label>
+              <input id="guest-name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+              <span class="field-error" id="name-error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="guest-phone">Phone number <span aria-hidden="true">*</span></label>
+              <input id="guest-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="07xx, 01xx or +254" required aria-describedby="phone-error">
+              <span class="field-error" id="phone-error" aria-live="polite"></span>
+            </div>
+          </div>
+          <p class="form-confirmation" id="form-confirmation" role="status" aria-live="polite" hidden>Your WhatsApp request is ready. If WhatsApp did not open, <a id="whatsapp-fallback" href="#" target="_blank" rel="noopener noreferrer">open your request here</a>. Your booking is confirmed only when MVUA replies to you on WhatsApp.</p>
+          <button class="button button-submit button-spa" id="submit-booking" type="submit">Send booking request on WhatsApp <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Your details are used only to prepare this WhatsApp booking request.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="shell">
+        <div class="section-heading">
+          <p class="eyebrow eyebrow-dark">Visit or call</p>
+          <h2 id="contact-title">Find your MVUA <em>moment.</em></h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-offers" id="contact-offers"></div>
+          <div class="map-panel">
+            <iframe id="spa-map" title="Map showing MVUA Spa at Shopper's Paradise in Nakuru" width="600" height="360" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="about:blank"></iframe>
+            <a class="map-link" id="map-link" href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Open spa location in Maps <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <p class="domain-note">Find us online at <a href="https://mvua.co.ke">mvua.co.ke</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-main">
+      <a class="brand footer-brand" href="#home" aria-label="MVUA Spa home">
+        <span class="brand-logo"><img src="./assets/logo.jpeg" width="42" height="42" alt="MVUA Spa logo"></span>
+        <span class="brand-copy"><strong>MVUA Spa</strong><small>Nakuru · Kenya</small></span>
+      </a>
+      <p>Inner Peace, Outer Beauty</p>
+      <div class="footer-offers" id="footer-offers"></div>
+    </div>
+    <div class="shell footer-bottom">
+      <span>© <span id="current-year"></span> MVUA Spa · Nakuru, Kenya</span>
+      <a href="https://mvua.co.ke">mvua.co.ke</a>
+      <a href="#contact">Contact MVUA</a>
+    </div>
+  </footer>
+</body>
+</html>

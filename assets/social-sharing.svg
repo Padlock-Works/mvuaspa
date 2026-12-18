@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">MVUA Spa Nakuru</title>
+  <desc id="description">Luxury Spa, Your Way. Choose an in-spa visit or a mobile spa experience in Nakuru.</desc>
+  <defs>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff8f0"/>
+      <stop offset="1" stop-color="#f5eadd"/>
+    </linearGradient>
+    <linearGradient id="drop" x1="290" y1="95" x2="420" y2="415" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c2540a"/>
+      <stop offset="1" stop-color="#f4b183"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#warm)"/>
+  <circle cx="1020" cy="107" r="220" fill="#f4b183" opacity=".19"/>
+  <circle cx="1035" cy="560" r="255" fill="#6b4423" opacity=".08"/>
+  <path d="M360 86c-41 70-115 131-115 204a115 115 0 0 0 230 0c0-73-74-134-115-204Z" fill="url(#drop)"/>
+  <text x="360" y="286" fill="#fff8f0" font-family="Georgia,serif" font-size="54" font-style="italic" font-weight="700" text-anchor="middle">mvua</text>
+  <text x="360" y="337" fill="#fff8f0" font-family="Arial,sans-serif" font-size="30" text-anchor="middle">Spa</text>
+  <path d="M260 369c47-21 79 5 111 19 37 16 75 13 113-20-10 42-48 73-98 73-61 0-108-28-126-72Z" fill="#6b4423"/>
+  <text x="610" y="168" fill="#6b4423" font-family="Georgia,serif" font-size="28" letter-spacing="5">NAKURU · KENYA</text>
+  <text x="610" y="252" fill="#2b1b10" font-family="Georgia,serif" font-size="72" font-weight="600">Luxury Spa,</text>
+  <text x="610" y="332" fill="#a94305" font-family="Georgia,serif" font-size="72" font-style="italic" font-weight="600">Your Way.</text>
+  <rect x="610" y="383" width="222" height="62" rx="8" fill="#6b4423"/>
+  <text x="721" y="421" fill="#fff8f0" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">VISIT OUR SPA</text>
+  <rect x="848" y="383" width="282" height="62" rx="8" fill="#a94305"/>
+  <text x="989" y="421" fill="#fff8f0" font-family="Arial,sans-serif" font-size="20" font-weight="700" text-anchor="middle">WE COME TO YOU</text>
+  <text x="610" y="501" fill="#66564a" font-family="Arial,sans-serif" font-size="23">In-spa care or a mobile treatment at your place.</text>
+  <text x="610" y="551" fill="#6b4423" font-family="Arial,sans-serif" font-size="22" font-weight="700">mvua.co.ke</text>
+</svg>
